@@ -25,5 +25,22 @@
       "type": "image/png",
       "purpose": "any"
     }
-  ]
+  ],
+  "description": "Consulte o repertório do videokê, encontre músicas por artista, gênero, idioma, título ou código e organize favoritos e sua lista de músicas.",
+  "id": "./",
+  "orientation": "any",
+  "lang": "pt-BR",
+  "dir": "ltr",
+  "categories": [
+    "music",
+    "entertainment",
+    "utilities"
+  ],
+  "prefer_related_applications": false,
+  "display_override": [
+    "standalone"
+  ],
+  "launch_handler": {
+    "client_mode": "navigate-existing"
+  }
 }
