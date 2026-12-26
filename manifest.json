@@ -24,6 +24,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ],
   "description": "Consulte o repertório do videokê, encontre músicas por artista, gênero, idioma, título ou código e organize favoritos e sua lista de músicas.",
