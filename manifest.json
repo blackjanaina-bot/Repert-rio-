@@ -1,1 +1,17 @@
-{"name":"Karaokê Digital","short_name":"Karaokê","start_url":"./","scope":"./","display":"standalone","background_color":"#10151d","theme_color":"#10151d"}
+{
+  "name": "Karaokê Digital",
+  "short_name": "Karaokê",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#10151d",
+  "theme_color": "#10151d",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
